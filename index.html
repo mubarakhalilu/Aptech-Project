@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/CSS/Style2.css">
+    <link rel="stylesheet" href="/index.html">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        body{
+            width: 100%;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+            background: white;
+        }
+        .center{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+        }
+        .menu{
+            width: 100%;
+            height: fit-content;
+            box-sizing: border-box;
+            background: rgb(37, 38, 53);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo{
+            width: fit-content;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 32px;
+            color: white;
+            font-weight: 600;
+            padding: 35px;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        #menu{
+            display: none;
+        }
+        .logo label{
+            display: none;
+        }
+        .items{
+            width: fit-content;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .item{
+            width: 100px;
+            padding: 10px 20px;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5mm;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 16px;
+            color: white;
+            text-decoration: none;
+        }
+        .item:hover{
+            background: rgba(100, 100, 100, 0.5);
+        }
+        @media screen and (max-width: 700px) {
+            .menu{
+                flex-direction: column;
+            }
+            .menu .logo label{
+                display: block;
+                cursor: pointer;
+                position: relative;
+                width: 30px;
+                height: 30px;
+            }
+            .menu .logo label::before{
+                position: absolute;
+                content:"☰";
+                font-family: "";
+                top: 0;
+                left: 0;
+                font-size: 30px;
+            }
+            .menu .items{
+                width: 100%;
+                flex-direction: column;
+                max-height: 0;
+                overflow: hidden;
+                transition: 0.25s;
+            }
+            .menu .item{
+                width: 100%;
+                padding: 15px;
+                border-radius: 0;
+                border-top: 0.5mm solid rgb(52, 53, 71);
+            }
+            #menu:checked ~ .items {
+                max-height: 500px;
+            }
+            #menu:checked ~ .logo label::before{
+                content: "X";
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <!--
+    <ol>
+        <li>Home</li>
+        <li>About Us</li>
+        <li>Contact</li>
+        <li>Gallery</li>
+        <li>Blog</li>
+    </ol>
+    -->
+
+    <nav  class="nav-bar">
+        <div class="center">
+            <div class="menu">
+                <input type="checkbox" name="" id="menu">
+            
+                <div class="logo">
+                     <label for="menu"></label>
+                </div>
+                <div class="items">
+                    <a href="index.html" class="item">Home</a>
+                    <a href="aboutus.html" class="item">About</a>
+                    <a href="contact.html" class="item">Contact</a>
+                    <a href="sign up.html" class="item">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <section>
+        <div class="container">
+            <div class="card">
+                <img src="/Photo/cyber.icon.jpg" alt="">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod libero et ab commodi ipsa ad porro provident, voluptates eaque blanditiis. Voluptate reiciendis voluptas tenetur pariatur molestiae quidem aut eius minus!</p>
+                <a href="">Buy me</a>
+            </div>
+            <div class="card">
+                <img src="/Photo/html.icon.png" alt="">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod libero et ab commodi ipsa ad porro provident, voluptates eaque blanditiis. Voluptate reiciendis voluptas tenetur pariatur molestiae quidem aut eius minus!</p>
+                <a href="">Buy me</a>
+            </div>
+            <div class="card">
+                <img src="/Photo/undraw_profile.svg" alt="">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod libero et ab commodi ipsa ad porro provident, voluptates eaque blanditiis. Voluptate reiciendis voluptas tenetur pariatur molestiae quidem aut eius minus!</p>
+                <a href="">Buy me</a>
+            </div>
+        
+        </div>
+       
+    </section>
+
+    <footer>
+        <div class="div-ftr">
+           
+            <div class="ftr">
+                <h2>Contact Us</h2>
+                <address>
+                    <p>E-mail: mubarakhalilu29@gmail.com</p>
+                    <p>Phone Number: +234 8068634668</p>
+                    <p>Adresss: No:20 ali road</p>
+                </address>
+            </div>
+
+            <div class="ftr">
+                <h2>Quick Links</h2>
+                <p><a href="#about Us">About Us</a></p>
+                <p><a href="#services">Services</a></p>
+                <p><a href="#projects">Projects</a></p>
+                <p><a href="#contact">Contact</a></p>
+            </div>
+
+            <div class="ftr">
+                <h2>Follow Us</h2>
+                <a href=""><i class="fa-brands fa-instagram"><img src="/Photo/instagram 1.jpg" alt="" srcset="" width="5%" height="20%"></i></a>
+                <a href=""><i class="fa-brands fa-x-twitter"><img src="/Photo/twiter 1.jpg" alt="" srcset="" width="9%" height="20%"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin"><img src="/Photo/facebook 2.png" alt="" srcset="" width="15%" height="20%"></i></a>
+                <a href=""><i class="fa-brands fa-github"><img src="/Photo/yutube 1.png" alt="" srcset="" width="12%" height="20%"></i></a>
+            </div>
+        </div>
+
+        <hr>
+        <p class="copyright">&copy; 2026 My portfolio. All rights Reserved. <a href="http://" target="_blank" rel="noopener noreferrer">Piracy</a></p>
+    </footer>
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const nav = document.querySelector('.nav-links');
+      
+        toggle.addEventListener('click', () => {
+          nav.classList.toggle('active');
+        });
+      </script>
+</body>
+</html>

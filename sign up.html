@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="/CSS/style1.css">
+</head>
+<body>
+    
+    <form action="" class="form">
+        <h1>Sign Up Your New Account</h1><br>
+        <div class="contain"><br><br>
+        <label for="">Surname</label> 
+        <input type="text"name="surname" id="surname" placeholder="Surname" required class="input"><br><br>
+        <label for="">Firstname</label>
+        <input type="text" name="firstname" id="firstname" placeholder="firstname" required class="inputt"><br><br>
+        <label for="email">Email Add</label>
+        <input type="email" name="email" id="email" placeholder="...@gmail.com" required class="inputtt"> <br><br>
+        <label for="password">password</label>
+        <input type="password" name="password" id="password" placeholder="Enter password" required pattern="(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}"title="Must be at Least 8 Characters, include an Upper case, a number and Symbol" class="input"> <br><br>
+        <label for="">Gender</label>
+        <input type="radio">Male
+        <input type="radio">Female <br><br>
+        <label for="">Course:</label>
+        
+        <select>
+            <option>SELECT OPTIONS</option>
+            <option>CYBER SECURITY</option>
+            <option>WEB DEVELOPMENT</option>
+            <option>DATA ANALYSIS</option>
+            <option>SOFTWARE DEVELOPMENT</option>
+            <option>DATA SCIENCE</option>
+        </select>
+        <br><br>
+        <label for="">Date Of Birth:</label> <br>
+        <input type="date" id="Calender"> <br><br>
+        
+        <label for="Phone Number"> Phone Number </label><br>
+        <input type="tel"><br><br>
+        <label for="">Upload Your Document</label>
+        <input type="file" name="file" id="file" placeholder="Document" required>
+        <br><br>
+        <label for="">Age:</label> <br>
+        <input type="number" name="Age"
+        min="18" max="48">
+        <br>
+        <br>
+        <label for="message">message</label> <br><br>
+        <textarea name="" id="" cols="30" rows="10"></textarea><br><br><br>
+        
+        
+       <button  class="btn">Sign Up</button>
+
+       <p class="link">Do you have an account?
+        <a href="/login.html">Log In</a></p>
+        
+
+    </div>
+    </form>
+    <script>
+     function validateEmail(){
+        const password=document.getElementById("password").value;
+        const confirmpassword=document.getElementById("confirmpassword").value;
+        const errormessage=document.getElementById("errormessage").value;
+    }
+    
+    </script>
+</body>
+</html>
